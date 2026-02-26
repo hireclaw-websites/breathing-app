@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BreathingApp - Guided Breathing Exercise</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌬️ BreathingApp</h1>
+            <p class="subtitle">Find your calm, one breath at a time</p>
+        </header>
+
+        <main>
+            <div class="technique-selector">
+                <label for="technique">Breathing Technique:</label>
+                <select id="technique">
+                    <option value="4-7-8">4-7-8 (Relaxation)</option>
+                    <option value="box">Box Breathing (Focus)</option>
+                    <option value="4-4-4-4">4-4-4-4 (Balance)</option>
+                </select>
+            </div>
+
+            <div class="duration-selector">
+                <label for="duration">Session Duration:</label>
+                <select id="duration">
+                    <option value="1">1 minute</option>
+                    <option value="3" selected>3 minutes</option>
+                    <option value="5">5 minutes</option>
+                    <option value="10">10 minutes</option>
+                    <option value="15">15 minutes</option>
+                </select>
+            </div>
+
+            <div class="sound-toggle">
+                <label>
+                    <input type="checkbox" id="soundEnabled" checked>
+                    <span>Sound cues</span>
+                </label>
+            </div>
+
+            <div class="breathing-circle-container">
+                <div class="breathing-circle" id="breathingCircle">
+                    <div class="circle-inner">
+                        <span class="breath-text" id="breathText">Ready</span>
+                        <span class="timer-display" id="timerDisplay">--:--</span>
+                    </div>
+                </div>
+                <div class="breathing-glow" id="breathingGlow"></div>
+            </div>
+
+            <div class="controls">
+                <button id="startBtn" class="btn btn-primary">Start Session</button>
+                <button id="stopBtn" class="btn btn-secondary" disabled>Stop</button>
+            </div>
+
+            <div class="technique-info" id="techniqueInfo">
+                <h3>4-7-8 Breathing</h3>
+                <p>Inhale for 4 seconds, hold for 7 seconds, exhale for 8 seconds. Perfect for relaxation and sleep.</p>
+            </div>
+
+            <div class="session-stats" id="sessionStats" style="display: none;">
+                <h3>Session Complete! 🎉</h3>
+                <div class="stats-grid">
+                    <div class="stat">
+                        <span class="stat-value" id="statDuration">0</span>
+                        <span class="stat-label">Minutes</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value" id="statBreaths">0</span>
+                        <span class="stat-label">Breaths</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value" id="statCycles">0</span>
+                        <span class="stat-label">Cycles</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Take a moment to breathe. You deserve it.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
